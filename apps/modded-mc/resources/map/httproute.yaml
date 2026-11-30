@@ -1,7 +1,10 @@
 apiVersion: gateway.networking.k8s.io/v1
 kind: HTTPRoute
 metadata:
-  name: modded-mc-map
+  labels:
+    app.kubernetes.io/instance: mc-f26-map
+    app.kubernetes.io/name: mc-f26-map
+  name: mc-f26-map
   namespace: modded-mc
 spec:
   hostnames:
@@ -13,10 +16,8 @@ spec:
       namespace: ingress
   rules:
     - backendRefs:
-        - group: ''
-          kind: Service
-          name: modded-mc-minecraft-map
-          port: 8100
+        - name: mc-f26-map
+          port: 8080
           weight: 1
       matches:
         - path:
