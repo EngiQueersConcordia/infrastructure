@@ -13,4 +13,4 @@ resources:
   - resources/pvc.yaml
 images:
   - name: ghcr.io/engiqueersconcordia/mc-f26-map
-    newTag: latest@sha256:1e57b74c13a36b3ce980902be9a87ed1fd0242c95dbbd051b2c38a6367eb538c
+    digest: sha256:1e57b74c13a36b3ce980902be9a87ed1fd0242c95dbbd051b2c38a6367eb538c
