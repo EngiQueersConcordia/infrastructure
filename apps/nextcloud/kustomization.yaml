@@ -2,13 +2,13 @@ namespace: nextcloud
 helmCharts:
   - name: nextcloud
     repo: https://nextcloud.github.io/helm/
-    version: 9.4.5
+    version: 9.4.6
     releaseName: nextcloud
     namespace: nextcloud
     valuesFile: values.yaml
   - name: redis
     repo: oci://registry-1.docker.io/cloudpirates
-    version: 0.40.0
+    version: 0.42.0
     releaseName: redis
     namespace: nextcloud
     valuesFile: values-redis.yaml
