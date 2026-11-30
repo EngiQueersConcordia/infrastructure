@@ -49,6 +49,7 @@
     },
     {
       "matchManagers": ["kustomize"],
+      "matchDepTypes": ["Kustomization"],
       "pinDigests": true
     }
   ],
