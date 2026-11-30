@@ -46,6 +46,10 @@
     {
       "matchDepNames": ["ghcr.io/engiqueersconcordia/**"],
       "automerge": true
+    },
+    {
+      "matchManagers": ["kustomize"],
+      "pinDigests": true
     }
   ],
   "branchConcurrentLimit": 0,
