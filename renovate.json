@@ -42,6 +42,15 @@
       "matchDepNames": ["website", "redbot"],
       "matchDatasources": "helm",
       "enabled": false
+    },
+    {
+      "matchDepNames": ["ghcr.io/engiqueersconcordia/**"],
+      "automerge": true
+    },
+    {
+      "matchManagers": ["kustomize"],
+      "matchDepTypes": ["Kustomization"],
+      "pinDigests": true
     }
   ],
   "branchConcurrentLimit": 0,

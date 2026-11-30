@@ -1,0 +1,36 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app.kubernetes.io/instance: mc-f26-map
+    app.kubernetes.io/name: mc-f26-map
+  name: mc-f26-map
+  namespace: modded-mc
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app.kubernetes.io/instance: mc-f26-map
+      app.kubernetes.io/name: mc-f26-map
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/instance: mc-f26-map
+        app.kubernetes.io/name: mc-f26-map
+    spec:
+      containers:
+        - image: ghcr.io/engiqueersconcordia/mc-f26-map
+          imagePullPolicy: IfNotPresent
+          livenessProbe:
+            httpGet:
+              path: /
+              port: http
+          name: mc-f26-map
+          ports:
+            - containerPort: 8080
+              name: http
+              protocol: TCP
+          readinessProbe:
+            httpGet:
+              path: /
+              port: http

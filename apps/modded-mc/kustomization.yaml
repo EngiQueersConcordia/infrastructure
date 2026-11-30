@@ -6,6 +6,11 @@ helmCharts:
     namespace: modded-mc
     valuesFile: values.yaml
 resources:
+  - resources/map/deployment.yaml
+  - resources/map/httproute.yaml
+  - resources/map/svc.yaml
   - resources/config.yaml
-  - resources/httproute.yaml
   - resources/pvc.yaml
+images:
+  - name: ghcr.io/engiqueersconcordia/mc-f26-map
+    digest: sha256:5d80382b98198db6b75f0fa2560564f8d1e2efb8fc4dd69f296954e8841c50ac
