@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: Service
+metadata:
+  labels:
+    app.kubernetes.io/instance: website
+    app.kubernetes.io/name: website
+  name: website
+  namespace: website-v2
+spec:
+  ports:
+    - name: http
+      port: 8080
+      protocol: TCP
+      targetPort: http
+  selector:
+    app.kubernetes.io/instance: website
+    app.kubernetes.io/name: website
+  type: ClusterIP

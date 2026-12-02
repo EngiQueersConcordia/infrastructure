@@ -1,1 +1,8 @@
-resources: []
+resources:
+  - resources/deployment.yaml
+  - resources/httproute.yaml
+  - resources/svc.yaml
+images:
+  - name: ghcr.io/engiqueersconcordia/website-v2
+    digest: sha256:c78d98c1f91e06086f1faa0985b2371cc9ca2f26df62d559bb7ef94781f35763
+
