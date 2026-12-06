@@ -45,7 +45,8 @@
     },
     {
       "matchDepNames": ["ghcr.io/engiqueersconcordia/**"],
-      "automerge": true
+      "automerge": true,
+      "ignoreTests": true
     },
     {
       "matchManagers": ["kustomize"],
