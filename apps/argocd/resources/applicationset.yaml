@@ -36,6 +36,9 @@ spec:
         name: in-cluster
   templatePatch: |- 
     spec:
+      source:
+        helm:
+          skipSchemaValidation: {{ (hasKey . "skipSchemaValidation") | ternary (index . "skipSchemaValidation") false | toJson }}
       syncPolicy:
         automated:
           enabled: {{ (hasKey . "autoSync") | ternary (index . "autoSync") true | toJson }}
