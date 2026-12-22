@@ -9,6 +9,10 @@ global:
     - key: "policy.engiqueers/light-node"
       operator: "Exists"
 
+  image:
+    # TODO: reset override once all helm charts have no more external $refs or when kustomize allows skip schema validation
+    tag: v3.5.13
+
 configs:
   cm:
     # GitHub workflow to reset the targetRevision on merge/close
