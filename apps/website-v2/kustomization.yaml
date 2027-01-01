@@ -4,5 +4,5 @@ resources:
   - resources/svc.yaml
 images:
   - name: ghcr.io/engiqueersconcordia/website-v2
-    digest: sha256:8f288c9a252a6207f5a3c9f1b9c8d2e0cc058e48604211272a070fdf60d68d03
+    digest: sha256:c318c9c8f88218b568f85c2baafd92bfd5cd51b5826859966014b9910410ed4b
 
